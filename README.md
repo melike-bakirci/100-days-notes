@@ -1,6 +1,6 @@
 # 100 Days Notes
 
-[MasterFabric Academy](https://github.com/masterfabric/one-hundered-days) MasterFabric 100-Day Software Developer Roadmap programı kapsamında tuttuğum çalışma notları.
+[MasterFabric Academy](https://github.com/masterfabric/one-hundered-days) MasterFabric 100-Day Software Developer programı kapsamında tuttuğum çalışma notları.
 
 ## İçerik
 
